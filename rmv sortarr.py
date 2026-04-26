@@ -1,1 +1,2 @@
-print(set(list(map(int, input().split()))))
+x = (list(map(int, input().split())))
+if 5 in x
