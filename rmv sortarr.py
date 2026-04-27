@@ -1,2 +1,8 @@
 x = (list(map(int, input().split())))
-if 5 in x
+y = []
+
+for n in x:
+    if n not in y:
+        y.append(n)
+        
+print(y)
