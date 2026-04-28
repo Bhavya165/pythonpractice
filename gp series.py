@@ -1,0 +1,5 @@
+a = int(input("first: "))
+r = float(input("ratio: "))
+n = int(input("range: "))
+sum = (a*(((r**n) - 1)/(r - 1)))
+print(sum)

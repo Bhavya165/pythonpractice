@@ -1,0 +1,5 @@
+a = int(input("first value: "))
+d = int(input("common difference: "))
+n = int(input("range: "))
+sum = int((n/2)*(2*a + (n-1)*d))
+print(sum)
