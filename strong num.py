@@ -4,7 +4,7 @@ s = 0
 z = n
 for i in range(len(str(n))):
     x = n % 10 
-    n = int(n/10)
+    n = n//10
     for j in range(1, x+1):
         f *= j
     print(f)
